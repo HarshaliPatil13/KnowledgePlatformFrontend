@@ -1,16 +1,132 @@
-# React + Vite
+# Knowledge Sharing Platform – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React-based frontend for an AI-powered Knowledge Sharing Platform.
+This application allows users to create, edit, and discover technical articles with AI-assisted writing features.
 
-Currently, two official plugins are available:
+# 1. Approach
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Architecture Overview
 
-## React Compiler
+The frontend is built using React and follows a component-based architecture.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Main Structure:
 
-## Expanding the ESLint configuration
+- Pages → Application screens  
+- Components → Reusable UI components  
+- Services → API communication using Axios  
+- Styles → CSS styling  
+- Routing → React Router DOM  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The frontend communicates with a Spring Boot backend using REST APIs.
+
+## Folder Structure
+src/
+│
+├── components
+├── pages
+├── services
+├── styles
+└── App.jsx
+
+## Key Design Decisions
+
+- Used React functional components with hooks
+- Implemented JWT-based authentication
+- Used Axios interceptor for automatic token handling
+- Integrated React Quill as Rich Text Editor
+- Created custom ProtectedRoute component
+- Designed clean card-based article UI
+- Separated search/filter UI from article card component
+
+# 2. AI Usage (Mandatory Section)
+
+## AI Tools Used
+
+- ChatGPT (development assistance)
+- OpenAI API (backend integration)
+
+## Where AI Helped
+
+- UI structure planning
+- React component structure suggestions
+- Axios configuration
+- Protected route implementation
+- AI feature flow design
+- README structuring
+
+## Manual Review & Corrections
+
+
+Used ChatGPT to assist with UI structure and AI feature design, then manually refined state management, routing logic, and styling to ensure clean implementation.
+
+# Features
+
+## User Features
+
+Searching Filtering
+
+## AI-Assisted Features
+
+- Improve Article Content
+- Suggest Relevant Tags
+- Generate AI Summary
+
+# Technologies Used
+
+- React
+- React Router DOM
+- Axios
+- React Quill
+- CSS
+- JWT Authentication
+
+Development Tools:
+
+- VS Code
+- Git
+- Chrome Browser
+
+# Setup Instructions
+
+## Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+- Backend server running on port 8080
+
+## Installation
+
+Inside frontend folder:
+npm install
+
+## Run Application
+npm run dev
+Frontend runs on:
+http://localhost:5173
+Make sure backend is running at:
+http://localhost:8080
+
+# Authentication Flow
+
+1. User logs in
+2. JWT token stored in localStorage
+3. Axios interceptor attaches token to requests
+4. Protected routes restrict unauthorized access
+
+# Future Improvements
+
+- Dark mode
+- Pagination
+- Infinite scroll
+- Article likes and comments
+- User profile page
+
+# Author
+
+Harshali Patil
+
+---
+
+# License
+
+This project is for educational and demonstration purposes.
