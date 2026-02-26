@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.container h2 {
+  margin-bottom: 25px;
+}
+
+
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+
+
+.ql-container {
+  border-radius: 6px;
+}
+
+.ql-toolbar {
+  border-radius: 6px 6px 0 0;
+}
+
+
+
+/* ===== Button System ===== */
+
+.btn {
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Blue */
+.btn-primary {
+  background-color: #2563eb;
+}
+
+.btn-primary:hover {
+  background-color: #1e40af;
+}
+
+/* Purple */
+.btn-purple {
+  background-color: #7c3aed;
+}
+
+.btn-purple:hover {
+  background-color: #6d28d9;
+}
+
+/* Green */
+.btn-success {
+  background-color: #16a34a;
+}
+
+.btn-success:hover {
+  background-color: #15803d;
+}
+
+/* Publish (Custom Color Example) */
+.btn-publish {
+  background-color: #059669;  /* Dark emerald */
+}
+
+.btn-publish:hover {
+  background-color: #047857;
+}
+
+/* Disabled */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
